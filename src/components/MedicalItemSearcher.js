@@ -180,7 +180,7 @@ class MedicalItemSearcher extends Component {
           onCancel={(e) => this.setState({ deleteItem: null })}
         />
         <Searcher
-            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código, nome..." }}
+            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código..." }}
             persistFilters
             searcherKey="medical_items"
           module="medicalItem"

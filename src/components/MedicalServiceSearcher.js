@@ -175,7 +175,7 @@ class MedicalServiceSearcher extends Component {
           onCancel={(e) => this.setState({ deleteService: null })}
         />
         <Searcher
-            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código, nome..." }}
+            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código..." }}
             persistFilters
             searcherKey="medical_services"
           module="medicalService"
